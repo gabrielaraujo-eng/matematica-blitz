@@ -17,7 +17,6 @@
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/matematica-blitz)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/matematica-blitz)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/matematica-blitz)
-![Link Checker](https://github.com/gabrielaraujo-eng/matematica-blitz/actions/workflows/link-checker.yml/badge.svg)
 ![Deploy Status](https://github.com/gabrielaraujo-eng/matematica-blitz/actions/workflows/pages.yml/badge.svg)
 
 ## Por que este jogo
