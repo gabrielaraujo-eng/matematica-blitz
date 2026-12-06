@@ -17,6 +17,7 @@
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/matematica-blitz)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/matematica-blitz)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/matematica-blitz)
+
 ## Por que este jogo
 
 Matemática Blitz nasceu como um jeito simples de praticar cálculo mental: uma partida curta, teclado na mão, cronômetro correndo e um recorde pessoal para tentar melhorar. É um único arquivo HTML, sem servidor, sem conta e sem coleta de dados.
