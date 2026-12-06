@@ -13,6 +13,9 @@
   </p>
 </div>
 
+![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/matematica-blitz)
+![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/matematica-blitz)
+![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/matematica-blitz)
 ![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/matematica-blitz)
 ## Por que este jogo
 
