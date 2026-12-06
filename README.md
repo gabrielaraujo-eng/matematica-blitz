@@ -21,6 +21,26 @@
 
 Matemática Blitz nasceu como um jeito simples de praticar cálculo mental: uma partida curta, teclado na mão, cronômetro correndo e um recorde pessoal para tentar melhorar. É um único arquivo HTML, sem servidor, sem conta e sem coleta de dados.
 
+## Como jogar
+
+- Escolha um **modo** e uma **dificuldade**, marque as operações que quer treinar e clique em **Começar partida**.
+- Digite o resultado com o mouse, no teclado numérico da tela ou no teclado físico.
+- A resposta é conferida **sozinha** no instante em que ficar correta: não precisa esperar nem apertar Enter.
+- Acertos seguidos aumentam o **combo**, que aumenta o bônus de pontuação. Errar, pular ou deixar o tempo estourar zera o combo.
+- Todo o progresso (nível, recordes, estatísticas e conquistas) fica salvo apenas no `localStorage` do navegador.
+
+### Teclas
+
+| Tecla | Ação |
+| --- | --- |
+| `0` a `9` | digitar a resposta |
+| `Enter` | confirmar quando a resposta estiver errada por completo |
+| `Backspace` | apagar um dígito |
+| `-` | inverter o sinal (dificuldade Insano pode dar negativo) |
+| `P` | pausar e retomar |
+| `S` | pular a conta |
+| `Esc` | pausar / sair da partida |
+
 ## Modos
 
 | Modo | Regra | Objetivo |
